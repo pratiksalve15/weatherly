@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Weatherly</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="card">
+
+        <h1>🌤 Weatherly</h1>
+
+        <div class="search-container">
+
+            <input
+                type="text"
+                id="cityInput"
+                placeholder="Search city..."
+                autocomplete="off"
+            >
+
+            <div id="suggestions" class="suggestions"></div>
+
+        </div>
+
+        <button class="search-btn" onclick="getWeather()">
+            Search Weather
+        </button>
+
+        <button class="location-btn" onclick="getCurrentLocation()">
+            📍 Use Current Location
+        </button>
+
+        <div id="weatherResult"></div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

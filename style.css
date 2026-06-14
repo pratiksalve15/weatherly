@@ -1,0 +1,162 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:linear-gradient(
+        135deg,
+        #667eea,
+        #764ba2,
+        #6dd5ed
+    );
+
+    background-size:300% 300%;
+    animation:gradientMove 12s ease infinite;
+}
+
+@keyframes gradientMove{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+.container{
+    width:100%;
+    display:flex;
+    justify-content:center;
+    padding:20px;
+}
+
+.card{
+    width:420px;
+    max-width:100%;
+
+    background:rgba(255,255,255,0.15);
+
+    backdrop-filter:blur(18px);
+    -webkit-backdrop-filter:blur(18px);
+
+    border:1px solid rgba(255,255,255,0.2);
+
+    border-radius:25px;
+
+    padding:30px;
+
+    box-shadow:0 8px 32px rgba(0,0,0,0.2);
+
+    color:white;
+}
+
+h1{
+    text-align:center;
+    margin-bottom:25px;
+}
+
+.search-container{
+    position:relative;
+}
+
+input{
+    width:100%;
+    padding:14px;
+    border:none;
+    border-radius:12px;
+    outline:none;
+    font-size:15px;
+}
+
+.search-btn,
+.location-btn{
+    width:100%;
+    padding:14px;
+    border:none;
+    border-radius:12px;
+    cursor:pointer;
+    font-size:15px;
+    font-weight:600;
+}
+
+.search-btn{
+    margin-top:15px;
+    background:white;
+    color:#6a11cb;
+}
+
+.location-btn{
+    margin-top:10px;
+    background:#00c896;
+    color:white;
+}
+
+.search-btn:hover,
+.location-btn:hover{
+    transform:translateY(-2px);
+}
+
+.suggestions{
+    position:absolute;
+    top:58px;
+    left:0;
+    width:100%;
+    background:white;
+    color:black;
+    border-radius:12px;
+    overflow-y:auto;
+    max-height:220px;
+    z-index:100;
+}
+
+.suggestion-item{
+    padding:12px;
+    cursor:pointer;
+}
+
+.suggestion-item:hover{
+    background:#f3f3f3;
+}
+
+.suggestion-item.selected{
+    background:#764ba2;
+    color:white;
+}
+
+.suggestions::-webkit-scrollbar{
+    width:7px;
+}
+
+.suggestions::-webkit-scrollbar-thumb{
+    background:#764ba2;
+    border-radius:10px;
+}
+
+.weather-card{
+    text-align:center;
+    margin-top:25px;
+}
+
+.weather-card img{
+    width:100px;
+}
+
+.temp{
+    font-size:48px;
+    font-weight:600;
+}
+
+.weather-info{
+    margin-top:10px;
+}
+
+.weather-info p{
+    margin:7px 0;
+}
